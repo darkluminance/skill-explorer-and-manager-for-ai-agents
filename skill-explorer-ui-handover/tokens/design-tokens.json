@@ -1,0 +1,85 @@
+{
+  "meta": {
+    "app": "Skill Explorer",
+    "framework": "Rust / GPUI",
+    "platform": "Windows 11",
+    "direction": "Tactile Phosphor"
+  },
+  "typography": {
+    "ui_sans": "Segoe UI Variable Text",
+    "code_mono": "Cascadia Mono",
+    "sizes": {
+      "window_title": {
+        "px": 18,
+        "weight": 600,
+        "tracking": "-0.01em"
+      },
+      "section_label": {
+        "px": 11,
+        "weight": 700,
+        "tracking": "0.06em",
+        "transform": "uppercase"
+      },
+      "body": {
+        "px": 13,
+        "weight": 500,
+        "line_height": 20
+      },
+      "code_path": {
+        "px": 12,
+        "weight": 400,
+        "line_height": 18,
+        "font_variant_numeric": "tabular-nums"
+      },
+      "badge": {
+        "px": 11,
+        "weight": 600,
+        "font_variant_numeric": "tabular-nums"
+      }
+    }
+  },
+  "layout": {
+    "rail_width_expanded_px": 220,
+    "rail_width_compact_px": 56,
+    "compact_breakpoint_px": 900,
+    "full_breakpoint_px": 1440,
+    "focus_ring_width_px": 2,
+    "pixel_sprite_size_px": 16
+  },
+  "themes": {
+    "dark": {
+      "surface_rail_acrylic": "rgba(18, 21, 28, 0.72)",
+      "surface_canvas": "#0E1014",
+      "surface_card": "#151820",
+      "surface_elevated": "#1C202B",
+      "border_subtle": "#242936",
+      "border_strong": "#353C4F",
+      "text_primary": "#F1F5F9",
+      "text_muted": "#8B94A7",
+      "accent_primary": "#5E9EFF",
+      "accent_shared": "#A78BFA",
+      "accent_git": "#34D399",
+      "status_warn": "#F59E0B",
+      "status_danger": "#EF4444",
+      "diff_add_bg": "rgba(52, 211, 153, 0.12)",
+      "diff_del_bg": "rgba(239, 68, 68, 0.14)"
+    },
+    "light": {
+      "surface_rail_acrylic": "rgba(241, 245, 249, 0.78)",
+      "surface_canvas": "#F8FAFC",
+      "surface_card": "#FFFFFF",
+      "surface_elevated": "#F1F5F9",
+      "border_subtle": "#E2E8F0",
+      "border_strong": "#CBD5E1",
+      "text_primary": "#0F172A",
+      "text_muted": "#475569",
+      "accent_primary": "#2563EB",
+      "accent_shared": "#7C3AED",
+      "accent_git": "#059669",
+      "status_warn": "#D97706",
+      "status_danger": "#DC2626",
+      "diff_add_bg": "rgba(16, 185, 129, 0.14)",
+      "diff_del_bg": "rgba(239, 68, 68, 0.14)"
+    }
+  }
+}
