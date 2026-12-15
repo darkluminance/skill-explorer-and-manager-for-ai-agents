@@ -1,6 +1,12 @@
 /target/
 /.dev/
 /dist/
+/tasks/
+/skill-explorer-ui-handover/
+/docs/*
+!/docs/research/
+/docs/research/*
+!/docs/research/coverage.md
 .env
 .env.*
 !.env.example

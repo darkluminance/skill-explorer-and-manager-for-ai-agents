@@ -47,5 +47,3 @@ For read-only inspection of selected directory trees, pass absolute folder paths
 ```powershell
 ./target/debug/skill-explorer.exe D:\Projects
 ```
-
-See [the product plan](docs/plan.md) and [the implementation review](tasks/todo.md) for scope and verification.
