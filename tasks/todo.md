@@ -142,5 +142,8 @@ All 27 existing tests passed outside the sandbox. Additional tests found false s
 
 - [x] Confirm the public repository name and review the project files.
 - [x] Keep build outputs and local fixtures ignored. Track the docs needed by tests.
-- [ ] Commit on main, create the empty GitHub repository and push.
-- [ ] Verify the remote branch and public visibility.
+- [x] Commit on main, create the empty GitHub repository and push.
+- [x] Verify the remote branch and public visibility.
+
+
+GitHub confirmed public visibility and main as the default branch. The remote matched initial commit 8236810.
